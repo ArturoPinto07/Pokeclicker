@@ -1,0 +1,41 @@
+html{
+    background-color: rgb(135, 178, 198);
+}
+h1{
+    padding-left: 40%;
+    color: red;
+}
+.oculto {
+    display: none;
+}
+#imagen-pokemon {
+    width: 250px;
+    height: 250px;
+}
+.grid-pokedex {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.tarjeta-pokemon {
+    background: #f9f9f9;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    width: 130px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.tarjeta-pokemon img {
+    width: 100px;
+    height: 100px;
+}
+
+.tarjeta-pokemon h3 {
+    font-size: 14px;
+    margin: 5px 0 0 0;
+    color: #333;
+}
